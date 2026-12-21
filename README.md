@@ -3,7 +3,7 @@
 This is the repository for the Stockfish website, hosted at [stockfishchess.org](https://stockfishchess.org).
 
 ## Requirements
-This project uses [Hugo Pipes](https://gohugo.io/hugo-pipes/scss-sass/) to compile SCSS and minify assets. Please make sure you have the **Hugo Extended** version installed. If you are not using the extended version this theme will not work.
+This project uses [Hugo Pipes](https://gohugo.io/hugo-pipes/transpile-sass-to-css/) to compile SCSS and minify assets. Please make sure you have the **Hugo Extended** version installed. If you are not using the extended version this theme will not work.
 
 To check your version of Hugo, run:
 
